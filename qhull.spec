@@ -9,11 +9,11 @@
 
 Name:		qhull
 Version:	2020.8.0.2
-Release:	3
+Release:	4
 Summary:	Compute convex hulls
 License:	GPL
 Group:		System/Libraries
-URL:		https://www.qhull.org/
+URL:		http://www.qhull.org/
 # See also https://github.com/qhull/qhull
 Source0:	http://www.qhull.org/download/%{name}-%(echo %{version} |cut -d. -f1)-src-%(echo %{version} |cut -d. -f2-).tgz
 Patch0:		qhull-2020-8.0.2-fix_path.patch
